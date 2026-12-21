@@ -1,5 +1,5 @@
 # Digital-skill
-Bùi Tiến Anh
-ID 4956030001
+Nguyễn Thị Hoài Thương
+ID 4956030066
 Sp Địa Lý K49A
 Đại Học Quy Nhơn
